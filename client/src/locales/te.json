@@ -1,0 +1,15 @@
+{
+  "app": "స్మార్ట్ ఫిర్యాదు",
+  "login": "లాగిన్",
+  "register": "రిజిస్టర్",
+  "logout": "లాగౌట్",
+  "raiseComplaint": "ఫిర్యాదు నమోదు",
+  "trackTicket": "టికెట్ స్టేటస్",
+  "message": "మెసేజ్",
+  "submit": "సబ్మిట్",
+  "ticketId": "టికెట్ ఐడి",
+  "status": "స్థితి",
+  "priority": "ప్రాధాన్యం",
+  "category": "వర్గం",
+  "language": "భాష"
+}

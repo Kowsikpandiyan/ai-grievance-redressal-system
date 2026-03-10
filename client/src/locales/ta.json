@@ -1,0 +1,15 @@
+{
+  "app": "ஸ்மார்ட் புகார்",
+  "login": "உள்நுழை",
+  "register": "பதிவு",
+  "logout": "வெளியேறு",
+  "raiseComplaint": "புகார் பதிவு",
+  "trackTicket": "டிக்கெட் நிலை",
+  "message": "செய்தி",
+  "submit": "சமர்ப்பி",
+  "ticketId": "டிக்கெட் ஐடி",
+  "status": "நிலை",
+  "priority": "முன்னுரிமை",
+  "category": "வகை",
+  "language": "மொழி"
+}

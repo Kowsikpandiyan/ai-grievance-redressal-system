@@ -1,0 +1,15 @@
+{
+  "app": "Smart Grievance",
+  "login": "Login",
+  "register": "Register",
+  "logout": "Logout",
+  "raiseComplaint": "Raise Complaint",
+  "trackTicket": "Track Ticket",
+  "message": "Message",
+  "submit": "Submit",
+  "ticketId": "Ticket ID",
+  "status": "Status",
+  "priority": "Priority",
+  "category": "Category",
+  "language": "Language"
+}
